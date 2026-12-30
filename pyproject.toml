@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-rent-vs-buy-wealth-sim"
+version = "0.1.0"
+description = "Zero-dependency Canadian Toronto/Ontario Rent vs. Buy 20-year net-worth & opportunity-cost simulator with LM Studio."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+canadian-rent-vs-buy-wealth-sim = "rent_vs_buy.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
